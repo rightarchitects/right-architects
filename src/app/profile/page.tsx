@@ -12,22 +12,32 @@ const team = [
   {
     name: "nida k",
     role: "junior architect",
-    image: "/team/member2.jpg",
+    image: "/team/member2.png",
   },
   {
-    name: "shinan",
+    name: "fathimath niha",
     role: "interior designer",
-    image: "/team/member3.jpeg",
+    image: "/team/member3.png",
   },
   {
-    name: "anshida",
-    role: "interior designer",
-    image: "/team/member4.jpeg",
+    name: "fahad",
+    role: "intern",
+    image: "/team/member4.png",
+  },
+  {
+    name: "misla",
+    role: "intern",
+    image: "/team/member5.png",
+  },
+  {
+    name: "jesbin",
+    role: "intern",
+    image: "/team/member6.png",
   },
   {
     name: "ajwad",
     role: "digital marketing",
-    image: "/team/member5.jpeg",
+    image: "/team/member7.jpeg",
   },
 ];
 
@@ -73,7 +83,7 @@ export default function ProfilePage() {
           {/* Image */}
           <div className="relative w-full max-w-md mx-auto lg:max-w-none aspect-[4/3] overflow-hidden rounded-lg">
             <Image
-              src="/hero/structure.png"
+              src="/hero/structure4.png"
               alt="Right Architects studio"
               fill
               className="object-cover"
